@@ -1681,7 +1681,7 @@ footer{text-align:center;padding:26px;border-top:1px solid var(--border);font-si
    ================================================================= */
 const META = {
   company: '청산도수산',
-  dataUpdated: '2026-12-22',                 // ← 봇이 매 실행 시 오늘 날짜로 갱신
+  dataUpdated: '2026-12-23',                 // ← 봇이 매 실행 시 오늘 날짜로 갱신
   rateNote: '비수도권(완도) <strong>금리 0.2%p 우대</strong> 유지',
   milestone: { fundId: 'fisheries-fund', date: '2026-06-15', label: '업력 3년 달성(6/15) — 2027년 수산업경영인 선발 대비 (2026 모집 2월 마감)' }
 };
@@ -1728,6 +1728,13 @@ const FUNDS = [
     links:[{c:'gov',u:'https://www.insurancesupport.or.kr/',t:'🟢 두루누리'},{c:'gov',u:'https://www.4insure.or.kr/',t:'💻 4대사회보험'},{c:'doc',u:'https://www.comwel.or.kr/',t:'📋 근로복지공단'}],
     action:'<strong>근로자 10인 미만 사업장 → 두루누리 누리집/공단 신청 → 신규가입 근로자 고용보험·국민연금 보험료 80% 지원.</strong> 4대보험 직원 1명의 월보수 270만원 미만이면 대상 — 인건비 부담 경감.',
     phone:'📞 두루누리 콜센터: <a href="tel:15880075" style="color:inherit;text-decoration:underline">1588-0075</a>' },
+
+  { id:'kosmes-startup', rank:5, cat:'fac', name:'중진공 창업기업지원자금 (창업기반)', org:'중소벤처기업진흥공단',
+    amount:'최대 60억<br>(운전 5억)', status:'window', start:'2027-01-04', deadline:'2027-01-05', hint:null, isNew:true,
+    when:'2027-01-04(월)~01-05(화) 1월 신청기간(서울·지방 소재 기업, 경기·인천은 01/06~07) · 2026-12-22 중기부 「2027년 중소기업 정책자금 운용계획」 발표 · 접수 시작·마감 시각은 중진공 누리집 공지에서 확인 · 이후에도 매월 초 접수 · 2027년부터 세부자금 14개→10개 통합 — 자금명·한도·금리는 융자계획 공고에서 확인(표시 한도는 2026년 기준) · 청년전용창업자금은 업력 3년 미만 대상이라 해당 없음(2026-06-15 업력 3년 경과)',
+    links:[{c:'gov',u:'https://www.kosmes.or.kr/dh/map/main.do',t:'🟢 중진공 신청'},{c:'gov',u:'https://www.kosmes.or.kr/nsh/SH/SBI/SHSBI099M0.do',t:'📅 지역본지부 신청일정'},{c:'gov',u:'https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310',t:'📋 중기부 사업공고'},{c:'news',u:'https://biz.heraldcorp.com/article/10976639',t:'📰 2027 운용계획 보도'}],
+    action:'<strong>연말까지 시설투자계획서·설비 견적서·재무제표 준비 → 01/04(월)~05(화) 중진공 누리집에서 온라인 신청(전남지역본부 사전 상담 권장).</strong> 업력 7년 미만 대상 — 냉동·물류 설비 계획을 구체화하고, 2027년 공고의 지원 대상 업종·한도를 먼저 확인할 것.',
+    phone:'📞 중진공 전남지역본부: <a href="tel:0612808070" style="color:inherit;text-decoration:underline">061-280-8070</a> · 정책자금 콜센터 1811-3655' },
 
   { id:'jn-fund', rank:6, cat:'op', name:'전남 소상공인 육성자금', org:'전라남도 / 전남신용보증재단',
     amount:'최대 2억', status:'window', start:'2026-10-01', deadline:'2026-12-31', hint:null,
